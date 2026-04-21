@@ -297,3 +297,4 @@ int index_add(Index *index, const char *path) {
     return index_save(index);
 }
 // load logic
+// save logic
