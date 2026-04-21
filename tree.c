@@ -215,3 +215,4 @@ int tree_from_index(ObjectID *id_out) {
 // parse
 // allocate
 // mode handling
+// hashing trees
