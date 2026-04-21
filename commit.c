@@ -225,3 +225,4 @@ int commit_create(const char *message, ObjectID *commit_id_out) {
 // commit headers
 // author logic
 // object writing
+// head handling
