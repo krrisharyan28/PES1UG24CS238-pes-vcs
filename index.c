@@ -299,3 +299,4 @@ int index_add(Index *index, const char *path) {
 // load logic
 // save logic
 // fsync
+// add logic
