@@ -300,3 +300,4 @@ int index_add(Index *index, const char *path) {
 // save logic
 // fsync
 // add logic
+// staging objects
