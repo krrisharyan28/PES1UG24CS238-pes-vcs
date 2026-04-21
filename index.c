@@ -296,8 +296,3 @@ int index_add(Index *index, const char *path) {
     // 5. Save the updated index atomically
     return index_save(index);
 }
-// load logic
-// save logic
-// fsync
-// add logic
-// staging objects
