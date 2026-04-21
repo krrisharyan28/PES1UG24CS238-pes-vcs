@@ -216,3 +216,4 @@ int tree_from_index(ObjectID *id_out) {
 // allocate
 // mode handling
 // hashing trees
+// object write
