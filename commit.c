@@ -226,3 +226,4 @@ int commit_create(const char *message, ObjectID *commit_id_out) {
 // author logic
 // object writing
 // head handling
+// branch advancing
