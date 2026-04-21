@@ -239,3 +239,4 @@ int object_read(const ObjectID *id, ObjectType *type_out, void **data_out, size_
 // implement logic
 // hash logic
 // write logic
+// append logic
